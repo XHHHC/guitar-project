@@ -46,7 +46,7 @@ const parts = {};
 // 加载Blender模型
 const loader = new GLTFLoader();
 loader.load(
-    './models/guitar副本.glb', // 替换为您的模型路径
+    './models/guitar.glb', // 替换为您的模型路径
     (gltf) => {
         const model = gltf.scene;
         scene.add(model);
